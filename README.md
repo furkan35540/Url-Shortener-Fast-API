@@ -25,7 +25,3 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
-
-## Screenshot
-
-(Add a screenshot here.)
